@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:08111f,50:183b68,100:00d4ff&height=210&section=header&text=M%20GOVIND%20MUKHIYA&fontSize=38&fontColor=ffffff&animation=fadeIn&desc=Software%20Developer%20%7C%20AI%20%26%20ML&descAlignY=65" alt="M Govind Mukhiya | Software Developer" />
+<img width="100%" src="./assets/banner.svg" alt="M Govind Mukhiya - Full Stack Developer and AI/ML" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+full-stack+applications;Exploring+AI+and+machine+learning;Learning+by+building;Open+to+software+development+roles)](https://github.com/govindmukhiya23)
 
@@ -23,6 +23,8 @@ const govind = {
   openTo: ["Software Developer", "Frontend Developer", "Full Stack Developer"]
 };
 ```
+
+<img width="100%" src="./assets/divider.svg" alt="" />
 
 ## ⚡ Tech stack
 
@@ -57,6 +59,8 @@ const govind = {
 
 [Explore my repositories →](https://github.com/govindmukhiya23?tab=repositories)
 
+<img width="100%" src="./assets/divider.svg" alt="" />
+
 ## 💼 Industry experience
 
 | Organization | Experience |
@@ -69,14 +73,26 @@ const govind = {
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=govindmukhiya23&show_icons=true&theme=github_dark&hide_border=true&title_color=38bdf8&icon_color=38bdf8&bg_color=0d1117" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=govindmukhiya23&layout=compact&theme=github_dark&hide_border=true&title_color=38bdf8&bg_color=0d1117" alt="Most-used languages" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=govindmukhiya23&show_icons=true&theme=github_dark&hide_border=true&title_color=38bdf8&icon_color=38bdf8&bg_color=0d1117" alt="GitHub statistics" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=govindmukhiya23&layout=compact&theme=github_dark&hide_border=true&title_color=38bdf8&bg_color=0d1117" alt="Most-used languages" />
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=govindmukhiya23&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=govindmukhiya23&bg_color=0d1117&color=38bdf8&line=38bdf8&point=a5f3fc&area=true&hide_border=true" alt="Contribution activity graph" />
+<img width="80%" src="https://streak-stats.demolab.com/?user=govindmukhiya23&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
+
+[View my GitHub contribution calendar](https://github.com/govindmukhiya23#js-contribution-activity)
+
+<!-- Optional: remove the comment markers below after the snake workflow has successfully created the output branch.
+
+## 🐍 Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/govindmukhiya23/govindmukhiya23/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/govindmukhiya23/govindmukhiya23/output/github-snake.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/govindmukhiya23/govindmukhiya23/output/github-snake.svg" alt="Animated GitHub contribution snake" />
+</picture>
+
+-->
 
 ## 🎯 Problem solving
 
@@ -94,4 +110,4 @@ I'm open to entry-level software development opportunities and collaborations on
 
 [LinkedIn](https://www.linkedin.com/in/m-govind-mukhiya-453a59302/) · [GitHub](https://github.com/govindmukhiya23) · [LeetCode](https://leetcode.com/u/govind2304/)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:08111f,50:183b68,100:00d4ff&height=100&section=footer" alt="" />
+<img width="100%" src="./assets/divider.svg" alt="" />

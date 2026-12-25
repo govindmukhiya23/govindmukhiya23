@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title description">
+  <title id="title">M Govind Mukhiya</title>
+  <desc id="description">Full Stack Developer focused on AI and machine learning</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111f"/>
+      <stop offset=".55" stop-color="#102b4d"/>
+      <stop offset="1" stop-color="#075985"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#bae6fd" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="260" rx="22" fill="url(#background)"/>
+  <rect width="1200" height="260" rx="22" fill="url(#grid)"/>
+  <circle cx="1010" cy="34" r="180" fill="#0ea5e9" opacity=".11"/>
+  <circle cx="1010" cy="34" r="125" fill="none" stroke="#7dd3fc" stroke-opacity=".16"/>
+  <circle cx="1010" cy="34" r="80" fill="none" stroke="#7dd3fc" stroke-opacity=".12"/>
+  <path d="M0 222C255 180 382 276 635 220s389-77 565-19" fill="none" stroke="#38bdf8" stroke-opacity=".16" stroke-width="2"/>
+  <rect x="270" y="192" width="660" height="2" rx="1" fill="url(#glow)"/>
+  <text x="600" y="112" text-anchor="middle" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" letter-spacing="2">M GOVIND MUKHIYA</text>
+  <text x="600" y="158" text-anchor="middle" fill="#bae6fd" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="3">FULL STACK DEVELOPER  ·  AI &amp; MACHINE LEARNING</text>
+</svg>
